@@ -14,3 +14,17 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Arcan Medical – Professional medical equipment supplier">
+  <meta name="keywords" content="medical equipment, ENT Comprehensive Treatment Unit，Wall-Mounted General Examination Diagnostic System，surgical lamp, air purification">
+  <title>Arcan Medical</title>
+</head>
+<body>
+  <h1>Welcome to Arcan Medical</h1>
+  <p>We provide high-quality medical devices to hospitals worldwide.</p>
+  <a href="https://www.arcanmedical.com">Visit Our Main Site</a>
+</body>
+</html>
